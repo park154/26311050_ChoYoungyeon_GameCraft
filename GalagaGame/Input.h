@@ -1,8 +1,8 @@
 #pragma once
+
 class Input
 {
 public:
-	void Init();
-	void Update();
+    static bool Pressed(int virtualKey);
+    static bool Held(int virtualKey);
 };
-
